@@ -10,7 +10,8 @@ two-line notice that links `COMMERCIAL.md` (who needs a license, how to ask). `C
 sign-off does not let the owner license a contribution commercially. The versions already on npm (0.2.0 to
 0.3.0-rc.5) stay under MPL-2.0 for whoever has them: MPL-2.0 cannot be withdrawn. They are no longer maintained and
 are deprecated from the owner's npm account (F722). F716–F721 replace the MPL entries; F716 (the release tarball check included) and F717
-pass, F719 waits for the merge to `main`. Open question 40: a lawyer reviews `CLA.md` and
+pass, and F719 passes since the merge (public repository with the license files; GitHub detects the
+license as NOASSERTION, it does not know PolyForm). Open question 40: a lawyer reviews `CLA.md` and
 `COMMERCIAL.md` and writes the commercial agreement.
 
 ## 2026-11-10: data layers on the ground change in place (KB-349, KB-350, KB-351)

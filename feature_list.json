@@ -8600,7 +8600,7 @@
         "Query the repository through the GitHub API and confirm it is public",
         "Confirm the public repository shows the license, the README licensing section, COMMERCIAL.md, the contributing guide, the security policy and the code of conduct, and that private vulnerability reporting is enabled"
       ],
-      "status": "failing"
+      "status": "passing"
     },
     {
       "id": "F720",

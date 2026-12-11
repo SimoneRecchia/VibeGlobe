@@ -8637,7 +8637,7 @@
         "Query the npm registry and assert each of those versions carries the deprecation message",
         "Assert the first version published after ADR 0197 declares PolyForm-Noncommercial-1.0.0 and ships the PolyForm LICENSE.md"
       ],
-      "status": "failing"
+      "status": "passing"
     }
   ]
 }

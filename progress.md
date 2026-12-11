@@ -10,7 +10,10 @@ two-line notice that links `COMMERCIAL.md` (who needs a license, how to ask). `C
 sign-off does not let the owner license a contribution commercially. The versions already on npm (0.2.0 to
 0.3.0-rc.5) stay under MPL-2.0 for whoever has them: MPL-2.0 cannot be withdrawn. They are no longer maintained and
 were deprecated from the owner's npm account on 2026-12-11, every published version from 0.0.0-stage to
-0.3.0-rc.5 (F722, whose last step is the next pre-release with the new license). F716–F721 replace the MPL entries; F716 (the release tarball check included) and F717
+0.3.0-rc.5, and 0.3.0-rc.6 went out the same day under the new license, the first such version (F722 passes).
+Its publish failed twice on Sigstore's transparency log (HTTP 500, outside the project) and passed in a new run
+minutes later; this container's software WebGPU loses its device in the one-call consumer check, which passes in the
+Package checks workflow on CI's image. F716–F721 replace the MPL entries; F716 (the release tarball check included) and F717
 pass, and F719 passes since the merge (public repository with the license files; GitHub detects the
 license as NOASSERTION, it does not know PolyForm). Open question 40: a lawyer reviews `CLA.md` and
 `COMMERCIAL.md` and writes the commercial agreement.

@@ -9,8 +9,8 @@ every `package.json` declares `PolyForm-Noncommercial-1.0.0`, and the 657 files 
 two-line notice that links `COMMERCIAL.md` (who needs a license, how to ask). `CLA.md` replaces `DCO.md`, since a DCO
 sign-off does not let the owner license a contribution commercially. The versions already on npm (0.2.0 to
 0.3.0-rc.5) stay under MPL-2.0 for whoever has them: MPL-2.0 cannot be withdrawn. They are no longer maintained and
-are deprecated from the owner's npm account (F722). F716–F721 replace the MPL entries. F716 and F717 still need their
-end-to-end steps; F719 waits for the merge to `main`. Open question 40: a lawyer reviews `CLA.md` and
+are deprecated from the owner's npm account (F722). F716–F721 replace the MPL entries; F716 (the release tarball check included) and F717
+pass, F719 waits for the merge to `main`. Open question 40: a lawyer reviews `CLA.md` and
 `COMMERCIAL.md` and writes the commercial agreement.
 
 ## 2026-11-10: data layers on the ground change in place (KB-349, KB-350, KB-351)

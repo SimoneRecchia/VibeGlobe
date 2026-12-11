@@ -8563,7 +8563,7 @@
         "Run the license audit and confirm every shipped third-party package is under a license in the permissive allowlist, and that ADR 0197 explains why each allowlisted license permits distribution inside a PolyForm Noncommercial project",
         "Run the release tarball check and confirm it requires the PolyForm-Noncommercial-1.0.0 license and the repository's LICENSE.md in the package"
       ],
-      "status": "failing"
+      "status": "passing"
     },
     {
       "id": "F717",
@@ -8577,7 +8577,7 @@
         "Open .github/ISSUE_TEMPLATE/ and .github/pull_request_template.md and confirm bug, feature, question and commercial-license templates, a security link instead of blank issues, and the agreement item; confirm DCO.md is gone",
         "Confirm the README links to the licensing section, COMMERCIAL.md, the contributing guide, the security policy and the code of conduct"
       ],
-      "status": "failing"
+      "status": "passing"
     },
     {
       "id": "F718",

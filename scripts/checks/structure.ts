@@ -20,7 +20,8 @@ const REQUIRED_APPS = ['playground'];
 export const PROJECT_LICENSE = 'PolyForm-Noncommercial-1.0.0';
 
 /** The license notice every distributed source file opens with (after a shebang line), ADR 0197. */
-const LICENSE_NOTICE = /^(#![^\n]*\n)?(\/\/|<!--) SPDX-License-Identifier: PolyForm-Noncommercial-1\.0\.0\. Copyright Simone Recchia\./;
+const LICENSE_NOTICE =
+  /^(#![^\n]*\n)?(\/\/|<!--) SPDX-License-Identifier: PolyForm-Noncommercial-1\.0\.0\. Copyright Simone Recchia\./;
 
 /** Reports distributed sources (not tests, declarations or fixtures) that do not open with the license notice. */
 export function findLicenseHeaderViolations(sources: readonly SourceFile[]): string[] {

@@ -96,7 +96,9 @@ describe('findStructureViolations', () => {
       'packages/core: package.json must declare "license": "PolyForm-Noncommercial-1.0.0"',
       'apps/playground: package.json must declare "license": "PolyForm-Noncommercial-1.0.0"',
     ]);
-    expect(findLicenseViolation('.', undefined)).toEqual(['.: package.json must declare "license": "PolyForm-Noncommercial-1.0.0"']);
+    expect(findLicenseViolation('.', undefined)).toEqual([
+      '.: package.json must declare "license": "PolyForm-Noncommercial-1.0.0"',
+    ]);
     expect(findLicenseViolation('.', PROJECT_LICENSE)).toEqual([]);
   });
 

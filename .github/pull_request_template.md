@@ -10,4 +10,4 @@
 
 ## Sign-off
 
-- [ ] Every commit is signed off under the [Developer Certificate of Origin](../DCO.md) (`git commit -s`), and the change is offered under the [Mozilla Public License 2.0](../LICENSE.md)
+- [ ] I have read [CLA.md](../CLA.md) and I accept it for this and all my future contributions to VibeGlobe

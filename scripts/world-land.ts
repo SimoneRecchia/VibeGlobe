@@ -52,8 +52,8 @@ writeFileSync(
 );
 writeFileSync(
   'apps/presets/src/world-land.ts',
-  `// This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not
-// distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
+  `// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0. Copyright Simone Recchia. Free for noncommercial use;
+// commercial use needs a license from the owner: https://github.com/SimoneRecchia/VibeGlobe/blob/main/COMMERCIAL.md
 /**
  * The world's land for the Europe preset's world package (F684): \`europeOpen({ worldLand: WORLD_LAND })\` keys the
  * package's sea out on it. A module of its own, so an application loads it only with its world package.

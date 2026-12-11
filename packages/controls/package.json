@@ -3,7 +3,7 @@
   "version": "0.2.0",
   "private": true,
   "description": "VibeGlobe controls: input handling, gestures and navigation logic.",
-  "license": "MPL-2.0",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "type": "module",
   "sideEffects": false,
   "exports": {

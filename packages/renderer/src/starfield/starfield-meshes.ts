@@ -1,5 +1,5 @@
-// This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not
-// distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0. Copyright Simone Recchia. Free for noncommercial use;
+// commercial use needs a license from the owner: https://github.com/SimoneRecchia/VibeGlobe/blob/main/COMMERCIAL.md
 // The space background's meshes (ADR 0181): one sprite of four vertices per catalog star, sized and lit in the vertex
 // stage by `starSprite`'s rule, and a full-screen backdrop that draws the Milky Way procedurally in galactic
 // coordinates, and the halo around the globe (F643). Both sit at the far end of the depth range like the atmosphere's sky and draw only where no surface

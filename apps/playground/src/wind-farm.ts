@@ -1,5 +1,5 @@
-// This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not
-// distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0. Copyright Simone Recchia. Free for noncommercial use;
+// commercial use needs a license from the owner: https://github.com/SimoneRecchia/VibeGlobe/blob/main/COMMERCIAL.md
 /**
  * `?scenario=wind-farm` (F627): 2,000 copies of a light wind turbine (`models/turbine.gltf`, 84 triangles, 120 m tall)
  * on a 50 × 40 grid 500 m apart south of Milan, as one `ModelSetLayer`: the turbine within 3,000 m of the eye, a

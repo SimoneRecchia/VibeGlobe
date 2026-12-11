@@ -3,7 +3,7 @@
   "version": "0.2.0",
   "private": true,
   "description": "VibeGlobe worker program: the single module worker that runs decoding tasks for the shared worker pool.",
-  "license": "MPL-2.0",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "type": "module",
   "sideEffects": false,
   "exports": {

@@ -64,14 +64,17 @@ the tools (`npx vibeglobe-data`). Before a version is on the npm registry, build
 
 ## Licensing
 
-VibeGlobe is open source under the [Mozilla Public License 2.0](LICENSE.md) (SPDX `MPL-2.0`), copyright Simone
-Recchia. There is no separate commercial license.
+VibeGlobe is source-available under the [PolyForm Noncommercial License 1.0.0](LICENSE.md) (SPDX
+`PolyForm-Noncommercial-1.0.0`), copyright Simone Recchia.
 
-- **Any use, commercial included:** you may use, change and distribute VibeGlobe, alone or inside larger works under
-  other licenses, at no cost.
-- **Changes to VibeGlobe's own files stay open:** if you distribute a modified VibeGlobe file, its source is available
-  under the MPL 2.0, and its license notice is kept. Your own files that only use VibeGlobe may stay under any
-  license.
+- **Free for noncommercial use:** personal study, research, experiments and hobby projects, and use by charities,
+  schools, public research, public safety or health organizations and government institutions. You may change and
+  share VibeGlobe under the same terms.
+- **Commercial use needs a commercial license:** any use to make money, directly or indirectly (by or for a company,
+  inside a product or a paid service, for a client, or resold), needs a license from the owner.
+  [COMMERCIAL.md](COMMERCIAL.md) explains who needs one and how to ask.
+- **Earlier versions:** 0.2.0 to 0.3.0-rc.5 were published under the Mozilla Public License 2.0 and are no longer
+  maintained; every later version is under these terms only.
 
 Third-party components keep their own licenses, listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Map data
 is not part of VibeGlobe: it is licensed by its providers, and the application that shows it chooses its sources,
@@ -89,5 +92,5 @@ npm run status     # feature-list progress
 - [CLAUDE.md](CLAUDE.md): how the library is developed, its rules and commands.
 - [PLAN.md](PLAN.md): the owner's brief; [docs/internal/](docs/internal/plan/README.md): plans, architecture
   decisions, research, bug and test logs.
-- [CONTRIBUTING.md](CONTRIBUTING.md): how to contribute, with the [Developer Certificate of Origin](DCO.md) sign-off.
+- [CONTRIBUTING.md](CONTRIBUTING.md): how to contribute, with the [contributor license agreement](CLA.md).
 - [SECURITY.md](SECURITY.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md): reports go to recchia.sim@gmail.com.

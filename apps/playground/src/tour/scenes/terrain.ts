@@ -1,5 +1,5 @@
-// This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not
-// distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0. Copyright Simone Recchia. Free for noncommercial use;
+// commercial use needs a license from the owner: https://github.com/SimoneRecchia/VibeGlobe/blob/main/COMMERCIAL.md
 /**
  * The Terrain chapter: the fixture server's analytic terrain (a 4,000 m peak at 6.86° E, 45.83° N and a ridge along
  * 46.5° N) offline, and Mapterhorn's terrain of Europe under the preset's satellite imagery online. Both read the

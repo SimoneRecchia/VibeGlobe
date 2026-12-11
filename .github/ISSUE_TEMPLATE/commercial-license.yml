@@ -1,0 +1,15 @@
+name: Commercial license
+description: Ask about a commercial license (any use to make money needs one).
+labels: [commercial-license]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Prices and contracts are never discussed in public: for a quote, write to recchia.sim@gmail.com as COMMERCIAL.md explains. Use this form only for general questions about the commercial license.
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What you want to know about the commercial license.
+    validations:
+      required: true

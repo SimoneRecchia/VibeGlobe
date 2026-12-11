@@ -7173,7 +7173,7 @@
         "Open the README licensing section and confirm it states MPL-2.0, that any use including commercial use is allowed, that modified VibeGlobe files stay under the MPL, and that there is no separate commercial license",
         "Run the license audit and confirm every shipped third-party package is under a license in the permissive allowlist, and that ADR 0043 explains why each allowlisted license permits distribution inside an MPL-2.0 project"
       ],
-      "status": "passing"
+      "status": "superseded"
     },
     {
       "id": "F567",
@@ -7187,7 +7187,7 @@
         "Open .github/ISSUE_TEMPLATE/ and .github/pull_request_template.md and confirm bug, feature and question templates, a security link instead of blank issues, no commercial-license template, and the sign-off item",
         "Confirm the README links to the licensing section, the contributing guide, the security policy and the code of conduct"
       ],
-      "status": "passing"
+      "status": "superseded"
     },
     {
       "id": "F568",
@@ -7211,7 +7211,7 @@
         "Assert the licensing section, contributing guide, Developer Certificate of Origin, security policy and code of conduct are reachable from the navigation",
         "Run a link checker over the built site and assert zero broken links"
       ],
-      "status": "failing"
+      "status": "superseded"
     },
     {
       "id": "F570",
@@ -7236,7 +7236,7 @@
         "Query the repository through the GitHub API and confirm it is public and its detected license is MPL-2.0",
         "Confirm the public repository shows the license, the README licensing section, the contributing guide, the security policy and the code of conduct, and that private vulnerability reporting is enabled"
       ],
-      "status": "pending"
+      "status": "superseded"
     },
     {
       "id": "F572",
@@ -8442,7 +8442,7 @@
         "Copy the minimal example into a new project that installs `vibeglobe` from npm and assert the globe renders",
         "Assert every link in the README resolves"
       ],
-      "status": "failing"
+      "status": "superseded"
     },
     {
       "id": "F707",
@@ -8455,7 +8455,7 @@
         "Assert `vibeglobe` is available at version 1.0.0 on the public npm registry with the MPL-2.0 license",
         "Install 1.0.0 into a fresh consumer project and assert the globe renders"
       ],
-      "status": "pending"
+      "status": "superseded"
     },
     {
       "id": "F708",
@@ -8550,6 +8550,94 @@
         "Start the Release workflow by hand on main with the next pre-release version and assert `vibeglobe@<version>` is on npm under `next`, with its tag and GitHub pre-release page"
       ],
       "status": "failing"
+    },
+    {
+      "id": "F716",
+      "milestone": 1,
+      "section": "Fixed constraints",
+      "description": "VibeGlobe is source-available under the PolyForm Noncommercial License 1.0.0, commercial use only under the owner's commercial license: LICENSE.md, and every package's LICENSE.md, hold the official text with the owner's Required Notice line, every package.json declares PolyForm-Noncommercial-1.0.0, every distributed source file opens with the license notice, COMMERCIAL.md says who needs a commercial license and how to ask for one, and every shipped dependency's license allows distribution under these terms.",
+      "steps": [
+        "Compare LICENSE.md, and every package's LICENSE.md, with the official PolyForm Noncommercial 1.0.0 text from the PolyForm Project and confirm they are identical apart from the leading Required Notice line naming the owner",
+        "Run npm run check and confirm it requires the SPDX identifier PolyForm-Noncommercial-1.0.0 in the root, library and app package.json files and the license notice at the top of every distributed source file under packages/*/src; confirm its unit tests cover a missing field and a missing notice",
+        "Open COMMERCIAL.md and confirm it states that any use to make money needs a commercial license, which uses are free, the contact address for a commercial license, and that the versions published under MPL-2.0 (0.2.0 to 0.3.0-rc.5) are no longer maintained",
+        "Run the license audit and confirm every shipped third-party package is under a license in the permissive allowlist, and that ADR 0197 explains why each allowlisted license permits distribution inside a PolyForm Noncommercial project",
+        "Run the release tarball check and confirm it requires the PolyForm-Noncommercial-1.0.0 license and the repository's LICENSE.md in the package"
+      ],
+      "status": "passing"
+    },
+    {
+      "id": "F717",
+      "milestone": 1,
+      "section": "Documentation and distribution",
+      "description": "The repository has a contributing guide that requires external contributors to accept a contributor license agreement letting the owner offer their contributions under PolyForm Noncommercial 1.0.0 and under commercial licenses, a security policy, a code of conduct, issue templates with a commercial-license template, and a pull request template that asks for the agreement.",
+      "steps": [
+        "Open CONTRIBUTING.md and confirm it requires external contributors to accept CLA.md and states the repository rules (feature list, tests, bugs, licenses, ADRs) and how to submit",
+        "Open CLA.md and confirm contributors keep their copyright, grant copyright and patent licenses that allow distribution under PolyForm Noncommercial 1.0.0 and under commercial licenses, and that it explains how to accept",
+        "Open SECURITY.md and CODE_OF_CONDUCT.md and confirm supported versions, a private reporting channel with the owner's contact address, a response time and the enforcement contact",
+        "Open .github/ISSUE_TEMPLATE/ and .github/pull_request_template.md and confirm bug, feature, question and commercial-license templates, a security link instead of blank issues, and the agreement item; confirm DCO.md is gone",
+        "Confirm the README links to the licensing section, COMMERCIAL.md, the contributing guide, the security policy and the code of conduct"
+      ],
+      "status": "passing"
+    },
+    {
+      "id": "F718",
+      "milestone": 15,
+      "section": "Documentation and distribution",
+      "description": "The documentation site also contains the licensing section (PolyForm Noncommercial 1.0.0) with the commercial-license page and contact, the contributing guide with the contributor license agreement, the security policy and the code of conduct with the reporting contact, with no broken links.",
+      "steps": [
+        "Build the documentation site",
+        "Assert the licensing section, the commercial-license page, contributing guide, contributor license agreement, security policy and code of conduct are reachable from the navigation",
+        "Run a link checker over the built site and assert zero broken links"
+      ],
+      "status": "failing"
+    },
+    {
+      "id": "F719",
+      "milestone": 15,
+      "section": "Fixed constraints",
+      "description": "By the first release the repository is public, as a source-available project under the PolyForm Noncommercial License 1.0.0 with commercial licenses from the owner.",
+      "steps": [
+        "Query the repository through the GitHub API and confirm it is public",
+        "Confirm the public repository shows the license, the README licensing section, COMMERCIAL.md, the contributing guide, the security policy and the code of conduct, and that private vulnerability reporting is enabled"
+      ],
+      "status": "failing"
+    },
+    {
+      "id": "F720",
+      "milestone": 15,
+      "section": "Documentation and distribution",
+      "description": "The README explains what VibeGlobe is, how to install `vibeglobe` from the public npm registry, the licensing (PolyForm Noncommercial 1.0.0, commercial licenses from the owner, the earlier MPL-2.0 versions), a minimal usage example, and links to every guide.",
+      "steps": [
+        "Open README.md and confirm the npm installation and licensing sections",
+        "Copy the minimal example into a new project that installs `vibeglobe` from npm and assert the globe renders",
+        "Assert every link in the README resolves"
+      ],
+      "status": "failing"
+    },
+    {
+      "id": "F721",
+      "milestone": 15,
+      "section": "Milestones (all must be completed)",
+      "description": "Version 1.0.0 of `vibeglobe` is published to npm with the PolyForm-Noncommercial-1.0.0 license.",
+      "steps": [
+        "Obtain the owner's approval to publish 1.0.0, as PLAN.md requires for externally visible actions",
+        "Run the release workflow for 1.0.0",
+        "Assert `vibeglobe` is available at version 1.0.0 on the public npm registry with the PolyForm-Noncommercial-1.0.0 license",
+        "Install 1.0.0 into a fresh consumer project and assert the globe renders"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "F722",
+      "milestone": 15,
+      "section": "Documentation and distribution",
+      "description": "The versions of `vibeglobe` published under MPL-2.0 (0.2.0 and 0.3.0-rc.1 to 0.3.0-rc.5) are deprecated on npm with a message that names the current license and COMMERCIAL.md, and the next published version declares PolyForm-Noncommercial-1.0.0.",
+      "steps": [
+        "Run npm deprecate for each of those versions with the message, from the owner's npm account",
+        "Query the npm registry and assert each of those versions carries the deprecation message",
+        "Assert the first version published after ADR 0197 declares PolyForm-Noncommercial-1.0.0 and ships the PolyForm LICENSE.md"
+      ],
+      "status": "pending"
     }
   ]
 }

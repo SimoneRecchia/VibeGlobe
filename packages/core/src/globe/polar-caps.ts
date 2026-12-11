@@ -1,5 +1,5 @@
-// This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not
-// distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0. Copyright Simone Recchia. Free for noncommercial use;
+// commercial use needs a license from the owner: https://github.com/SimoneRecchia/VibeGlobe/blob/main/COMMERCIAL.md
 /**
  * The fill of the polar caps beyond ±85.0511° that no imagery source covers (KB-211, ADR 0008 update 2026-10-26): the
  * draw list gives such cap tiles the imagery handle -2 (north) or -3 (south), which the renderer draws in these colors.

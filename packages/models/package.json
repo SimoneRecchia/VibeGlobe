@@ -3,7 +3,7 @@
   "version": "0.2.0",
   "private": true,
   "description": "VibeGlobe models: glTF 2.0 and GLB parsing and validation, Draco and meshopt decoding in workers, node transforms and a renderer-neutral model description.",
-  "license": "MPL-2.0",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "type": "module",
   "sideEffects": false,
   "exports": {

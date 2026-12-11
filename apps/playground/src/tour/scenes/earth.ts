@@ -1,5 +1,5 @@
-// This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not
-// distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0. Copyright Simone Recchia. Free for noncommercial use;
+// commercial use needs a license from the owner: https://github.com/SimoneRecchia/VibeGlobe/blob/main/COMMERCIAL.md
 /** The Earth chapter: the globe with demo data, space and atmosphere, the Sun and the night, the polar caps. */
 import type { AtmosphereLevel } from '@vibeglobe/core';
 import { xyzImagery } from '@vibeglobe/sources';

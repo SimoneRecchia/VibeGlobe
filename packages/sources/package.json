@@ -3,7 +3,7 @@
   "version": "0.2.0",
   "private": true,
   "description": "VibeGlobe sources: source adapters for imagery, terrain, vector and 3D data, with provider profiles.",
-  "license": "MPL-2.0",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "type": "module",
   "sideEffects": false,
   "exports": {

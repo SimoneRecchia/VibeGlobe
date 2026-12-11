@@ -28,7 +28,7 @@
     "path": "tools/configs/*.json",
     "description": "The pipeline's dataset configurations and their pinned source lists, written for this project",
     "source": "VibeGlobe",
-    "license": "MPL-2.0"
+    "license": "PolyForm-Noncommercial-1.0.0"
   },
   {
     "package": "vibeglobe",
@@ -58,7 +58,7 @@
     "path": "worker/wasm/third-party.json",
     "description": "The record of the compiled components",
     "source": "VibeGlobe",
-    "license": "MPL-2.0"
+    "license": "PolyForm-Noncommercial-1.0.0"
   },
   {
     "package": "vibeglobe",
@@ -71,21 +71,21 @@
   {
     "package": "vibeglobe",
     "source": "VibeGlobe",
-    "license": "MPL-2.0",
+    "license": "PolyForm-Noncommercial-1.0.0",
     "path": "llms.txt",
     "description": "The index of the guides for AI agents, copied from the repository root when the package is packed"
   },
   {
     "package": "vibeglobe",
     "source": "VibeGlobe",
-    "license": "MPL-2.0",
+    "license": "PolyForm-Noncommercial-1.0.0",
     "path": "docs/guides/*.md",
     "description": "The guides, copied from docs/guides when the package is packed (scripts/release/tarballs.ts)"
   },
   {
     "package": "vibeglobe",
     "source": "VibeGlobe",
-    "license": "MPL-2.0",
+    "license": "PolyForm-Noncommercial-1.0.0",
     "path": "docs/data-licenses.md",
     "description": "The default datasets, their licenses and attribution, copied from docs/ when the package is packed"
   },

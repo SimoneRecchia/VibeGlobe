@@ -1,5 +1,5 @@
-// This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not
-// distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0. Copyright Simone Recchia. Free for noncommercial use;
+// commercial use needs a license from the owner: https://github.com/SimoneRecchia/VibeGlobe/blob/main/COMMERCIAL.md
 /** Factory functions of the built-in layer kinds (docs/internal/plan/api.md: `globe.layers.add(pointLayer({ ... }))`). */
 import { ClusterLayer, type ClusterLayerOptions } from './cluster-layer.js';
 import { DataLayer, type DataLayerOptions } from './data-layer.js';

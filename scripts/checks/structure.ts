@@ -16,19 +16,18 @@ export const LIBRARY_PACKAGES = [
 ];
 const REQUIRED_APPS = ['playground'];
 
-/** SPDX identifier that every package.json declares, the root included (ADR 0043). */
-export const PROJECT_LICENSE = 'MPL-2.0';
+/** SPDX identifier that every package.json declares, the root included (ADR 0197). */
+export const PROJECT_LICENSE = 'PolyForm-Noncommercial-1.0.0';
 
-/** The MPL 2.0 Exhibit A notice every distributed source file opens with (after a shebang line), ADR 0043. */
-const LICENSE_NOTICE =
-  /^(#![^\n]*\n)?(\/\/|<!--) This Source Code Form is subject to the terms of the Mozilla Public License, v\. 2\.0\./;
+/** The license notice every distributed source file opens with (after a shebang line), ADR 0197. */
+const LICENSE_NOTICE = /^(#![^\n]*\n)?(\/\/|<!--) SPDX-License-Identifier: PolyForm-Noncommercial-1\.0\.0\. Copyright Simone Recchia\./;
 
-/** Reports distributed sources (not tests, declarations or fixtures) that do not open with the MPL notice. */
+/** Reports distributed sources (not tests, declarations or fixtures) that do not open with the license notice. */
 export function findLicenseHeaderViolations(sources: readonly SourceFile[]): string[] {
   return sources
     .filter((source) => !/\.(test|spec)\.ts$|\.d\.ts$|\/__fixtures__\//.test(source.path))
     .filter((source) => !LICENSE_NOTICE.test(source.content))
-    .map((source) => `${source.path}: must open with the MPL 2.0 notice (Exhibit A)`);
+    .map((source) => `${source.path}: must open with the PolyForm Noncommercial notice`);
 }
 
 /** Reports a manifest at `dir` whose license is not the project license. */

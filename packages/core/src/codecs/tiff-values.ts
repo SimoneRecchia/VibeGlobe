@@ -1,5 +1,5 @@
-// This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not
-// distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0. Copyright Simone Recchia. Free for noncommercial use;
+// commercial use needs a license from the owner: https://github.com/SimoneRecchia/VibeGlobe/blob/main/COMMERCIAL.md
 /** TIFF tag values (TIFF 6.0 section 2), shared by `@vibeglobe/sources`' GeoTIFF reader and `@vibeglobe/tools`. */
 
 /** Bytes per value of each TIFF field type, by type (1 to 12; type 0 does not exist and reads as a byte). */

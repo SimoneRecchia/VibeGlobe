@@ -3,7 +3,7 @@
   "version": "0.2.0",
   "private": true,
   "description": "VibeGlobe layers: data layers: primitives, labels, styling, picking and draping.",
-  "license": "MPL-2.0",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "type": "module",
   "sideEffects": false,
   "exports": {

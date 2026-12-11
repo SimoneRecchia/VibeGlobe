@@ -3,7 +3,7 @@
   "version": "0.2.0",
   "private": true,
   "description": "VibeGlobe gis: coordinate parsing and formatting, reference-system transforms, geodesic measurement and view-state serialization.",
-  "license": "MPL-2.0",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "type": "module",
   "sideEffects": false,
   "exports": {

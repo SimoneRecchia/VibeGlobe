@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "description": "The playground's own maps: the Europe preset of free, redistributable sources (europeOpen). Not part of the published library (ADR 0187).",
-  "license": "MPL-2.0",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "type": "module",
   "sideEffects": false,
   "exports": {

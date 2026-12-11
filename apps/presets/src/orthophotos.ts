@@ -1,5 +1,5 @@
-// This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not
-// distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0. Copyright Simone Recchia. Free for noncommercial use;
+// commercial use needs a license from the owner: https://github.com/SimoneRecchia/VibeGlobe/blob/main/COMMERCIAL.md
 /**
  * `@vibeglobe/presets/orthophotos`: national and regional orthophoto services of Europe whose terms allow commercial
  * use and redistribution, read on 2026-10-26, 2026-10-31 and 2026-11-01 (ADR 0182). Each is a layer of its own, clipped per pixel to its country's

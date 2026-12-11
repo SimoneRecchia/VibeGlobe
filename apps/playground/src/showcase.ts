@@ -1,5 +1,5 @@
-// This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not
-// distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0. Copyright Simone Recchia. Free for noncommercial use;
+// commercial use needs a license from the owner: https://github.com/SimoneRecchia/VibeGlobe/blob/main/COMMERCIAL.md
 /**
  * The playground's UI (owner, 2026-10-25; `page-mode.ts` decides when): on every page the default controls of
  * `@vibeglobe/ui` (compass, zoom, tilt, 2D / 3D / Auto, home); on the showcase every control and tool of the package,

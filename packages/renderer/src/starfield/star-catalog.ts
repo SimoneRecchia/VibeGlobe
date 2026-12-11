@@ -1,5 +1,5 @@
-// This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not
-// distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0. Copyright Simone Recchia. Free for noncommercial use;
+// commercial use needs a license from the owner: https://github.com/SimoneRecchia/VibeGlobe/blob/main/COMMERCIAL.md
 // The star catalog (ADR 0181) and how a star looks: its direction, magnitude and color, and the size and peak of its
 // sprite at a pixel ratio, so a star keeps its brightness on every display and never shimmers when the sky moves.
 // The catalog is an engine asset (ADR 0015): `bsc5-stars.bin`, the 9,096 stars of the Yale Bright Star Catalog, 5th

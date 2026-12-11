@@ -1,5 +1,5 @@
-// This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not
-// distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0. Copyright Simone Recchia. Free for noncommercial use;
+// commercial use needs a license from the owner: https://github.com/SimoneRecchia/VibeGlobe/blob/main/COMMERCIAL.md
 /**
  * NASA's Blue Marble from GIBS (ADR 0182), served as WMS GetMap in EPSG:4326: one image per Web Mercator tile, of the
  * tile's extent, its rows linear in latitude, which the engine draws as they are (`latitudeRows`, KB-232). Drawn as

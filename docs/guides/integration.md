@@ -327,9 +327,10 @@ offline packages, storage quotas and LAN setups.
 
 ## Licensing
 
-VibeGlobe is under the [Mozilla Public License 2.0](https://github.com/SimoneRecchia/VibeGlobe/blob/main/LICENSE.md):
-any use, commercial included, inside works under any license; a modified VibeGlobe file you distribute stays under the
-MPL 2.0. The third-party code the packages ship is listed in
+VibeGlobe is under the
+[PolyForm Noncommercial License 1.0.0](https://github.com/SimoneRecchia/VibeGlobe/blob/main/LICENSE.md): free for
+noncommercial use; an application that makes money, directly or indirectly, needs the owner's commercial license
+([COMMERCIAL.md](https://github.com/SimoneRecchia/VibeGlobe/blob/main/COMMERCIAL.md)). The third-party code the packages ship is listed in
 [`THIRD_PARTY_NOTICES.md`](https://github.com/SimoneRecchia/VibeGlobe/blob/main/THIRD_PARTY_NOTICES.md). Map data has
 licenses of its own: see [data licenses](../data-licenses.md).
 

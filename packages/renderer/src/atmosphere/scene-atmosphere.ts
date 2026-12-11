@@ -1,5 +1,5 @@
-// This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not
-// distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0. Copyright Simone Recchia. Free for noncommercial use;
+// commercial use needs a license from the owner: https://github.com/SimoneRecchia/VibeGlobe/blob/main/COMMERCIAL.md
 import type { AtmosphereSettings, DepthPath, FrameView, RendererQuality } from '@vibeglobe/core';
 import type { MeshBasicNodeMaterial, Object3D, Scene } from 'three/webgpu';
 import { Atmosphere, createAtmosphereFrame, globeFrame, morphFrame } from './atmosphere.js';

@@ -1,5 +1,5 @@
-// This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not
-// distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0. Copyright Simone Recchia. Free for noncommercial use;
+// commercial use needs a license from the owner: https://github.com/SimoneRecchia/VibeGlobe/blob/main/COMMERCIAL.md
 // The orientation of the sky (ADR 0181): the rotation from the J2000 celestial frame of the star catalog to the
 // engine's Earth-fixed axes at a time, precession (IAU 1976, Lieske et al. 1977) then the Earth's rotation by Greenwich
 // mean sidereal time (Meeus, Astronomical Algorithms, 2nd ed., ch. 12), and the galactic frame of the Milky Way

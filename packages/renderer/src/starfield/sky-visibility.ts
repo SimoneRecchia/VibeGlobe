@@ -1,5 +1,5 @@
-// This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not
-// distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0. Copyright Simone Recchia. Free for noncommercial use;
+// commercial use needs a license from the owner: https://github.com/SimoneRecchia/VibeGlobe/blob/main/COMMERCIAL.md
 // How much of the space background shows (ADR 0181): all of it from space and at night, none under the atmosphere's
 // daytime sky near the ground, faded in between, and none around a flat map seen from high above. Near the ground the
 // flat map lies in the tangent plane at its anchor (ADR 0008), so the celestial frame still fits its horizon there.

@@ -1,5 +1,5 @@
-// This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not
-// distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0. Copyright Simone Recchia. Free for noncommercial use;
+// commercial use needs a license from the owner: https://github.com/SimoneRecchia/VibeGlobe/blob/main/COMMERCIAL.md
 /**
  * The Vector chapter: the playground's bundled styles over its fixture tiles (`public/vector-tiles/`: invented streets
  * of Milan, MapLibre's demotiles of the world, a DEM of the Mont Blanc massif), 3D buildings, and OpenFreeMap online.

@@ -1,6 +1,6 @@
 # 0043. License: Mozilla Public License 2.0, contributions with a DCO sign-off
 
-- Status: Accepted
+- Status: Superseded by 0197
 - Date: 2026-10-24
 - Milestone: M15 (applies to every milestone; supersedes the license part of ADR 0015, item 7)
 
@@ -27,3 +27,7 @@ Since ADR 0015 (2026-10-20) VibeGlobe was source-available under the PolyForm No
 - The entries that required the noncommercial license, the CLA or the commercial-license contact are `superseded`: F543, F544, F556, F557, F560 and F561. New entries F566–F571 carry the same requirements under MPL-2.0 (`docs/internal/feature-changes.md`).
 - Open question 13 (the legal review) now covers only the README licensing text; question 14 is answered.
 - Verified by `npm run check` (license field and notices), `npm run licenses` (the audit) and the release tarball check.
+
+## Update 2026-12-11
+
+Superseded by [ADR 0197](0197-license-polyform-noncommercial.md): from 2026-12-11 VibeGlobe is under the PolyForm Noncommercial License 1.0.0 with commercial licenses from the owner, and external contributions need the CLA. The versions published under MPL-2.0 keep it.

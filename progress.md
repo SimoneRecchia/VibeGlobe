@@ -9,7 +9,8 @@ every `package.json` declares `PolyForm-Noncommercial-1.0.0`, and the 657 files 
 two-line notice that links `COMMERCIAL.md` (who needs a license, how to ask). `CLA.md` replaces `DCO.md`, since a DCO
 sign-off does not let the owner license a contribution commercially. The versions already on npm (0.2.0 to
 0.3.0-rc.5) stay under MPL-2.0 for whoever has them: MPL-2.0 cannot be withdrawn. They are no longer maintained and
-are deprecated from the owner's npm account (F722). F716–F721 replace the MPL entries; F716 (the release tarball check included) and F717
+were deprecated from the owner's npm account on 2026-12-11, every published version from 0.0.0-stage to
+0.3.0-rc.5 (F722, whose last step is the next pre-release with the new license). F716–F721 replace the MPL entries; F716 (the release tarball check included) and F717
 pass, and F719 passes since the merge (public repository with the license files; GitHub detects the
 license as NOASSERTION, it does not know PolyForm). Open question 40: a lawyer reviews `CLA.md` and
 `COMMERCIAL.md` and writes the commercial agreement.

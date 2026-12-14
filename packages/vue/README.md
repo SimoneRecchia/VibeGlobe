@@ -43,9 +43,10 @@ export const ZoomReadout = defineComponent({
 ## Pitfalls
 
 - `VibeGlobe` fills its parent: the parent must have a height.
-- Without `baseImageryUrl` the globe starts on the NASA Blue Marble shipped in the package (`dayImageUrl()` of
-  `vibeglobe/sources`), which the bundler copies to the application's assets.
-- `baseImageryUrl`, `imagery`, `backend`, `controls`, `gltf`, `workers` and `options` are read once, at start; the
+- Without `baseImageryUrl` the globe starts on the NASA Blue Marble in the folder of `earthImages` (default
+  `EARTH_IMAGES_URL` of `vibeglobe/sources`, a GitHub Pages site whose origin goes in the page's `connect-src`);
+  `earthImages: false` downloads none and starts on a plain sea.
+- `baseImageryUrl`, `earthImages`, `imagery`, `backend`, `controls`, `gltf`, `workers` and `options` are read once, at start; the
   camera props, `viewMode`, `layers`, `networkMode` and `qualityPreset` change the running engine.
 - The composables and child components work inside `VibeGlobe`'s default slot.
 - The component creates workers only for `imagery`: with `terrain` in `options` and no `imagery`, pass `workers`.

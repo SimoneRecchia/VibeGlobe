@@ -1,7 +1,7 @@
 // @vitest-environment happy-dom
 // F699: one call starts the globe with the application's services; tiles are required, terrain and geocoder optional.
 import type { GlobeOptions, TerrainSource } from '@vibeglobe/core';
-import { DAY_IMAGE_POLAR_CAPS, dayImageUrl } from '@vibeglobe/sources';
+import { DAY_IMAGE_POLAR_CAPS, dayImageUrl, earthBase } from '@vibeglobe/sources';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 const created: GlobeOptions[] = [];
@@ -61,6 +61,13 @@ describe('createVibeGlobe', () => {
     await createVibeGlobe(container(), { tiles: { imagery }, baseImageryUrl: '/world.webp' });
     expect(created[0]?.baseImageryUrl).toBe('/world.webp');
     expect(created[0]).not.toHaveProperty('polarCapColors');
+  });
+
+  it('takes the day image from the folder of earthImages, or with false a plain sea (ADR 0198)', async () => {
+    await createVibeGlobe(container(), { tiles: { imagery }, earthImages: '/earth/' });
+    await createVibeGlobe(container(), { tiles: { imagery }, earthImages: false });
+    expect(created[0]).toMatchObject(earthBase('/earth/'));
+    expect(created[1]).toMatchObject(earthBase(false));
   });
 
   it('draws the style in the language asked, removed on destroy; a style that fails stops everything', async () => {

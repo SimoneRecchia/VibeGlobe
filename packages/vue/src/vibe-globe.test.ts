@@ -6,7 +6,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import type { NavigationControls } from '@vibeglobe/controls';
 import { createApp, createSSRApp, effectScope, h, nextTick, shallowRef } from 'vue';
 import { renderToString } from 'vue/server-renderer';
-import { DAY_IMAGE_POLAR_CAPS, dayImageUrl } from '@vibeglobe/sources';
+import { DAY_IMAGE_POLAR_CAPS, dayImageUrl, earthBase } from '@vibeglobe/sources';
 
 const created: GlobeOptions[] = [];
 const handlers = new Map<string, (payload: unknown) => void>();
@@ -193,6 +193,13 @@ describe('controls options, exposed controls and the glTF loader (F628, F629)', 
     mountGlobe({}).unmount();
     expect(created[1]?.baseImageryUrl).toBe('/base.jpg');
     expect(created[1]).not.toHaveProperty('polarCapColors');
+  });
+
+  it('passes earthImages on: the day image from that folder, or with false a plain sea (ADR 0198)', () => {
+    mountGlobe({ baseImageryUrl: undefined, earthImages: '/earth/' }).unmount();
+    mountGlobe({ baseImageryUrl: undefined, earthImages: false }).unmount();
+    expect(created[0]).toMatchObject(earthBase('/earth/'));
+    expect(created[1]).toMatchObject(earthBase(false));
   });
 
   it("useTiltAvailable follows the controls' tilt availability, and is true without controls", async () => {

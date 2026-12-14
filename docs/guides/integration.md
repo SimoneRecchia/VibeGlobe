@@ -53,9 +53,9 @@ assemble the same engine piece by piece, for an application that needs to choose
 
 `baseImageryUrl` is an equirectangular image of the whole world (for example a JPEG of 4096 × 2048 pixels). The engine
 drapes it over the globe before any tile arrives and wherever no imagery layer has a tile. `createGlobe` and the Web
-Component require it; `createVibeGlobe` and the Vue component default to the NASA Blue Marble shipped in the package
-(`dayImageUrl()` of `vibeglobe/sources`, with its polar caps `DAY_IMAGE_POLAR_CAPS`), which bundlers copy to the
-application's assets. `globe.ready` waits for it, and rejects with a `GlobeError` (`resource-failed`)
+Component require it; `createVibeGlobe` and the Vue component default to the NASA Blue Marble in the folder of their
+`earthImages` option (`dayImageUrl()` of `vibeglobe/sources`, with its polar caps `DAY_IMAGE_POLAR_CAPS`), by default
+`EARTH_IMAGES_URL`, a GitHub Pages site; `earthImages: false` downloads none and starts on a plain sea. `globe.ready` waits for it, and rejects with a `GlobeError` (`resource-failed`)
 when it fails to load. The [hosting guide](hosting.md) shows how to build one from public-domain data.
 
 ## Plain TypeScript
@@ -153,7 +153,8 @@ the controls and, when `imagery` is set, the workers (`createWorkers()` of `vibe
 
 | Prop                                                           | Applied         | Effect                                                                     |
 | -------------------------------------------------------------- | --------------- | -------------------------------------------------------------------------- |
-| `baseImageryUrl`                                               | at start        | The base image (default: the shipped NASA Blue Marble)                     |
+| `baseImageryUrl`                                               | at start        | The base image (default: the day image of `earthImages`)                   |
+| `earthImages`                                                  | at start        | The folder of `day.webp` and `night.webp`, or `false` for none             |
 | `imagery`                                                      | at start        | Imagery sources, bottom first                                              |
 | `backend`                                                      | at start        | `'auto'` (default), `'webgpu'` or `'webgl2'`                               |
 | `controls`                                                     | at start        | `true` (default), `false`, or the options of `createControls`              |

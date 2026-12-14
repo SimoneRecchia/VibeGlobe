@@ -26,7 +26,8 @@ The application hosts these outputs itself and shows each attribution wherever t
 
 ## Images shipped in the package
 
-Two images ship in `vibeglobe/sources` (ADR 0194); an application that shows them shows their attribution.
+Two images are served from `EARTH_IMAGES_URL` of `vibeglobe/sources`, the GitHub Pages site of
+`SimoneRecchia/vibeglobe-earth` (ADR 0198); an application that shows them shows their attribution.
 
 | Image                                                        | Used by                                 | License       | Attribution (exact)                                                                                | Source                                                                                                           |
 | ------------------------------------------------------------ | --------------------------------------- | ------------- | -------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |

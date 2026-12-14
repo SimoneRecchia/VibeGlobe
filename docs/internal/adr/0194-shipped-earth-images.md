@@ -1,6 +1,6 @@
 # 0194. Two images of the Earth ship with the package
 
-- Status: Accepted
+- Status: Superseded by 0198
 - Date: 2026-11-05
 - Milestone: M7 (F712; partly supersedes ADR 0187 on the base image)
 

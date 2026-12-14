@@ -10,7 +10,7 @@ import {
   type TileService,
 } from '@vibeglobe/core';
 import { createRenderer } from '@vibeglobe/renderer';
-import { DAY_IMAGE_POLAR_CAPS, dayImageUrl } from '@vibeglobe/sources';
+import { earthBase } from '@vibeglobe/sources';
 import { addDefaultControls, createUi, type Ui } from '@vibeglobe/ui';
 import { createWorkers } from '@vibeglobe/worker';
 
@@ -24,10 +24,17 @@ export interface VibeGlobeOptions extends Omit<
   /** Place search; without it the search box accepts coordinates only. */
   readonly geocoder?: GeocoderService;
   /**
-   * An equirectangular image of the whole world, shown where no tile is loaded yet (default: the NASA Blue Marble
-   * shipped with the package, `dayImageUrl()` of `vibeglobe/sources`, with its polar caps).
+   * An equirectangular image of the whole world, shown where no tile is loaded yet (default: the day image of
+   * `earthImages`, with its polar caps).
    */
   readonly baseImageryUrl?: string;
+  /**
+   * The folder of the images of the whole Earth, `day.webp` and `night.webp` (default `EARTH_IMAGES_URL` of
+   * `vibeglobe/sources`, ADR 0198), or false to download none: the globe is then a plain sea until the tiles arrive.
+   * Read only without `baseImageryUrl`. Before ADR 0198 the day image shipped in the package and this option did not
+   * exist: to go back, drop it here and pass `earthBase()` without an argument.
+   */
+  readonly earthImages?: string | false;
   /** Mouse, touch and keyboard navigation options, or false for none. */
   readonly controls?: ControlsOptions | false;
   /** The ready-made controls (search, zoom, compass, fullscreen, coordinates); false for none. */
@@ -52,15 +59,15 @@ export interface VibeGlobe {
  * style does not load.
  */
 export async function createVibeGlobe(container: HTMLElement, options: VibeGlobeOptions): Promise<VibeGlobe> {
-  const { tiles, geocoder, controls, ui: withUi = true, language, baseImageryUrl, ...engine } = options;
+  const { tiles, geocoder, controls, ui: withUi = true, language, baseImageryUrl, earthImages, ...engine } = options;
   if (!tiles) throw new GlobeError('invalid-option', 'createVibeGlobe needs a tile service: { tiles }');
+  const base = baseImageryUrl ? { baseImageryUrl } : earthBase(earthImages);
   const globe = createGlobe({
-    ...(baseImageryUrl ? {} : { polarCapColors: DAY_IMAGE_POLAR_CAPS }),
+    ...base,
     ...engine,
     container,
     renderer: createRenderer(),
     ...(controls === false ? {} : { controls: createControls(controls) }),
-    baseImageryUrl: baseImageryUrl ?? dayImageUrl(),
     imagery: tiles.imagery,
     workers: createWorkers(),
   });

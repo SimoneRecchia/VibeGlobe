@@ -3,7 +3,7 @@
 import type { ControlsOptions, NavigationControls } from '@vibeglobe/controls';
 import type { Globe, GlobeOptions, ImagerySource, ViewInit } from '@vibeglobe/core';
 import { createRenderer, type BackendChoice, type RendererOptions } from '@vibeglobe/renderer';
-import { DAY_IMAGE_POLAR_CAPS, dayImageUrl } from '@vibeglobe/sources';
+import { earthBase } from '@vibeglobe/sources';
 import { createWorkers } from '@vibeglobe/worker';
 
 /** Engine options the component passes through unchanged (everything it does not build itself). */
@@ -14,8 +14,10 @@ export type GlobeExtraOptions = Omit<
 
 /** What the component needs to start an engine: its props, resolved. */
 export interface GlobeConfig {
-  /** The base image; without one, the NASA Blue Marble shipped with the package and its polar caps. */
+  /** The base image; without one, the day image of `earthImages` and its polar caps. */
   readonly baseImageryUrl?: string | undefined;
+  /** The folder of the images of the whole Earth, or false for none (ADR 0198); read only without a base image. */
+  readonly earthImages?: string | false | undefined;
   readonly backend: BackendChoice;
   /** Navigation: off (false), the defaults (true) or these options (F625's tilt policy, the navigation mode…). */
   readonly controls: boolean | ControlsOptions;
@@ -38,13 +40,13 @@ export function globeOptions(
 ): GlobeOptions {
   const imagery = config.imagery ?? [];
   const workers = config.workers ?? (imagery.length > 0 ? createWorkers() : undefined);
+  const base = config.baseImageryUrl ? { baseImageryUrl: config.baseImageryUrl } : earthBase(config.earthImages);
   return {
-    ...(config.baseImageryUrl ? {} : { polarCapColors: DAY_IMAGE_POLAR_CAPS }),
+    ...base,
     ...config.options,
     container,
     renderer: createRenderer({ backend: config.backend, ...(config.gltf ? { gltf: config.gltf } : {}) }),
     ...(controls ? { controls } : {}),
-    baseImageryUrl: config.baseImageryUrl ?? dayImageUrl(),
     view: config.view,
     ...(imagery.length > 0 ? { imagery } : {}),
     ...(workers ? { workers } : {}),

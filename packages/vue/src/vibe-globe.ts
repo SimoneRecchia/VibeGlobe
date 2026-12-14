@@ -169,10 +169,17 @@ export const VibeGlobe = defineComponent({
   name: 'VibeGlobe',
   props: {
     /**
-     * URL of the base image draped on the whole globe before any tile arrives. Default: the NASA Blue Marble shipped
-     * with the package (`dayImageUrl()` of `vibeglobe/sources`), with its polar caps. Read when the engine starts.
+     * URL of the base image draped on the whole globe before any tile arrives. Default: the day image of
+     * `earthImages`, with its polar caps. Read when the engine starts.
      */
     baseImageryUrl: { type: String, default: undefined },
+    /**
+     * The folder of the images of the whole Earth, `day.webp` and `night.webp` (default `EARTH_IMAGES_URL` of
+     * `vibeglobe/sources`, ADR 0198), or false to download none: a plain sea until the tiles arrive. Read only without
+     * `baseImageryUrl`, when the engine starts. To go back to the image shipped in the package (ADR 0194), remove this
+     * prop and see `EARTH_IMAGES_URL`.
+     */
+    earthImages: { type: [String, Boolean] as PropType<string | false>, default: undefined },
     /** Imagery sources, bottom first. Read when the engine starts. */
     imagery: { type: Array as PropType<readonly ImagerySource[]>, default: undefined },
     /** 'auto' (WebGPU, falling back to WebGL2), 'webgpu' or 'webgl2'. Read when the engine starts. */

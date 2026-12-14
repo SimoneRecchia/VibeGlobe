@@ -214,23 +214,26 @@ const lights = mercatorImage({
 // A layer of its own: globe.imageryLayers.add({ id: 'night-lights', blend: 'night', sources: [lights] }).
 ```
 
-## Images of the Earth shipped with the package
+## Images of the Earth
 
-Two public-domain images ship in `vibeglobe/sources`; bundlers copy them to the application's assets, and nothing
-downloads them unless the application uses them.
+Two public-domain images of the whole Earth are served from `EARTH_IMAGES_URL`, the GitHub Pages site of
+`SimoneRecchia/vibeglobe-earth` (CORS open to every origin); nothing downloads them unless the application uses them.
+Every function takes another folder holding the same two files, for a network without internet; the folder's origin
+goes in the page's Content Security Policy (`connect-src`).
 
-- `dayImageUrl()`: NASA Blue Marble with bathymetry by day, equirectangular, 4096 × 2048 pixels (0.85 MB), the default
-  base image of `createVibeGlobe` and the Vue component. Pass it with `DAY_IMAGE_POLAR_CAPS` to `createGlobe`, and
+- `dayImageUrl(folder?)`: NASA Blue Marble with bathymetry by day, equirectangular, 4096 × 2048 pixels (0.85 MB), the
+  default base image of `createVibeGlobe` and the Vue component, whose `earthImages` option names the folder, or is
+  `false` for none: `earthBase(earthImages)` gives their base image and polar caps, a plain sea without images. Pass it with `DAY_IMAGE_POLAR_CAPS` to `createGlobe`, and
   show `DAY_IMAGE_CREDIT` with the other credits.
 - `nightLights(image?)`: the night side's city lights, a `blend: 'night'` layer (`NIGHT_LIGHTS_ID`) cut from NASA's
-  Black Marble 2016 (`nightImageUrl()`, Web Mercator, 2048 pixels), or from the application's own image of the world.
+  Black Marble 2016 (`nightImageUrl(folder?)`, Web Mercator, 2048 pixels), or from the application's own image.
 
 ```ts
 import { createGlobe } from 'vibeglobe/core';
-import { DAY_IMAGE_POLAR_CAPS, dayImageUrl, NIGHT_LIGHTS_ID, nightLights } from 'vibeglobe/sources';
+import { DAY_IMAGE_POLAR_CAPS, dayImageUrl, NIGHT_LIGHTS_ID, nightImageUrl, nightLights } from 'vibeglobe/sources';
 
 const globe = createGlobe({ container, renderer, baseImageryUrl: dayImageUrl(), polarCapColors: DAY_IMAGE_POLAR_CAPS });
-globe.imageryLayers.add({ ...nightLights(), visible: false }); // or nightLights('/my/night-lights.webp')
+globe.imageryLayers.add({ ...nightLights(), visible: false }); // or nightLights(nightImageUrl('/my/earth/'))
 // Shown with the night side: globe.setAtmosphere({ dayNight: 1, timeMs: Date.now() }).
 globe.imageryLayers.set(NIGHT_LIGHTS_ID, { visible: true });
 ```

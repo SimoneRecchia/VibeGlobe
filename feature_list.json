@@ -8515,7 +8515,7 @@
         "Unit-test that both images resolve to WebP files next to their module, that `nightLights` cuts its night layer from the shipped image or from the one given, and that `createVibeGlobe` and the Vue component start on the shipped day image with its polar caps without a base image and on the application's own otherwise",
         "Pack the release and confirm the tarball holds both images, each recorded in `scripts/release/assets.json`"
       ],
-      "status": "passing"
+      "status": "superseded"
     },
     {
       "id": "F713",
@@ -8636,6 +8636,18 @@
         "Run npm deprecate for each of those versions with the message, from the owner's npm account",
         "Query the npm registry and assert each of those versions carries the deprecation message",
         "Assert the first version published after ADR 0197 declares PolyForm-Noncommercial-1.0.0 and ships the PolyForm LICENSE.md"
+      ],
+      "status": "passing"
+    },
+    {
+      "id": "F723",
+      "milestone": 7,
+      "section": "Map sources: map-agnostic design",
+      "description": "Two public-domain images of the whole Earth are defaults an application may replace or turn off, downloaded from a folder and not shipped in the package: by default `EARTH_IMAGES_URL`, the GitHub Pages site of `SimoneRecchia/vibeglobe-earth`, where they are replaced with no release. `dayImageUrl(folder?)` and `nightImageUrl(folder?)` find them in that folder or in the application's; `createVibeGlobe` and the Vue component take `earthImages`, the folder or `false` for a plain sea that downloads nothing.",
+      "steps": [
+        "Unit-test that both images are found in the default folder and in the one given, that `earthBase` gives the day image with its polar caps or, with false, a one-pixel sea in a data URL with caps of the same color, and that `createVibeGlobe` and the Vue component pass `earthImages` on",
+        "Pack the release and confirm the tarball holds neither image",
+        "Fetch both images from `EARTH_IMAGES_URL` with an Origin header and confirm each is a WebP served with `Access-Control-Allow-Origin: *`"
       ],
       "status": "passing"
     }

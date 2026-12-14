@@ -32,6 +32,8 @@ export {
   DAY_IMAGE_CREDIT,
   DAY_IMAGE_POLAR_CAPS,
   dayImageUrl,
+  EARTH_IMAGES_URL,
+  earthBase,
   NIGHT_LIGHTS_ID,
   nightImageUrl,
   nightLights,
